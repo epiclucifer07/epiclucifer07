@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" alt="epiclucifer07 — web and Android projects in electric blue and violet" width="100%" />
+<img src="./assets/profile-banner.svg" alt="epiclucifer07 — web and Android projects in cream and brown" width="100%" />
 
-[![Typing headline](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3200&pause=900&color=9DBBFF&center=true&vCenter=true&width=820&lines=Building+polished+web+experiences%3BExploring+Android+with+Kotlin+and+Compose%3BDesigning+thoughtful+product+interfaces)](https://github.com/DenverCoder1/readme-typing-svg)
+[![Typing headline](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3200&pause=900&color=60452F&center=true&vCenter=true&width=820&lines=Building+polished+web+experiences%3BExploring+Android+with+Kotlin+and+Compose%3BDesigning+thoughtful+product+interfaces)](https://github.com/DenverCoder1/readme-typing-svg)
 
-[![GitHub profile](https://img.shields.io/badge/GitHub-epiclucifer07-111827?style=flat-square&logo=github&logoColor=white)](https://github.com/epiclucifer07)
-[![Repositories](https://img.shields.io/badge/Explore-Public%20Projects-334155?style=flat-square&logo=github&logoColor=white)](https://github.com/epiclucifer07?tab=repositories)
+[![GitHub profile](https://img.shields.io/badge/GitHub-epiclucifer07-76533B?style=flat-square&logo=github&logoColor=F8F0E4&labelColor=D7BC9B)](https://github.com/epiclucifer07)
+[![Repositories](https://img.shields.io/badge/Explore-Public%20Projects-8A6445?style=flat-square&logo=github&logoColor=F8F0E4&labelColor=E2CFB5)](https://github.com/epiclucifer07?tab=repositories)
 
 </div>
 
@@ -24,7 +24,7 @@ I build interface-led web projects and Android apps. My current work spans React
 ## Languages and technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind,firebase,kotlin,androidstudio,git,github&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Vite, Tailwind CSS, Firebase, Kotlin, Android Studio, Git, and GitHub" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind,firebase,kotlin,androidstudio,git,github&theme=light" alt="HTML, CSS, JavaScript, TypeScript, React, Vite, Tailwind CSS, Firebase, Kotlin, Android Studio, Git, and GitHub" />
 </p>
 
 ### Tools and platforms
