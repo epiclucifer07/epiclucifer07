@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="150" viewBox="0 0 846 150" role="img" aria-labelledby="t d">
+  <title id="t">GitHub activity graph</title><desc id="d">Placeholder while the first GitHub Actions refresh generates the contribution activity graph.</desc>
+  <rect x="1" y="1" width="844" height="148" rx="16" fill="#0d1117" stroke="#26354b"/>
+  <circle cx="45" cy="48" r="5" fill="#62c2db"/><text x="65" y="53" fill="#dce7f7" font-family="Arial,sans-serif" font-size="16" font-weight="700">ACTIVITY MOMENTUM</text>
+  <path d="M41 111h764" stroke="#26354b"/><path d="M52 104l70-16 66 22 70-36 66 16 68-25 71 18 71-38 74 17 66-22" fill="none" stroke="#6ea8ff" stroke-width="2" opacity=".72"/>
+  <text x="40" y="137" fill="#8b9bb2" font-family="Arial,sans-serif" font-size="13">The chart will refresh from the public contribution history when Actions runs.</text>
+</svg>
