@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="150" viewBox="0 0 846 150" role="img" aria-labelledby="t d">
+  <title id="t">Most-used languages card</title><desc id="d">Placeholder while the first GitHub Actions refresh generates the language treemap.</desc>
+  <rect x="1" y="1" width="844" height="148" rx="16" fill="#0d1117" stroke="#26354b"/>
+  <circle cx="45" cy="48" r="5" fill="#8b7bff"/><text x="65" y="53" fill="#dce7f7" font-family="Arial,sans-serif" font-size="16" font-weight="700">LANGUAGE COMPOSITION</text>
+  <rect x="42" y="76" width="250" height="38" rx="8" fill="#1b3150"/><rect x="300" y="76" width="178" height="38" rx="8" fill="#292448"/><rect x="486" y="76" width="127" height="38" rx="8" fill="#1d3b43"/><rect x="621" y="76" width="180" height="38" rx="8" fill="#1c222c"/>
+  <text x="40" y="137" fill="#8b9bb2" font-family="Arial,sans-serif" font-size="13">Actual languages are calculated from the public source repositories on the first refresh.</text>
+</svg>
