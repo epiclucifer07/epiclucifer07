@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="150" viewBox="0 0 846 150" role="img" aria-labelledby="t d">
+  <title id="t">GitHub profile overview card</title><desc id="d">Placeholder while the first GitHub Actions refresh generates profile statistics.</desc>
+  <rect x="1" y="1" width="844" height="148" rx="16" fill="#0d1117" stroke="#26354b"/>
+  <circle cx="45" cy="48" r="5" fill="#6ea8ff"/><text x="65" y="53" fill="#dce7f7" font-family="Arial,sans-serif" font-size="16" font-weight="700">PROFILE OVERVIEW</text>
+  <text x="40" y="91" fill="#8b9bb2" font-family="Arial,sans-serif" font-size="14">The first scheduled GitHub Actions run will replace this card with live public profile metrics.</text>
+  <text x="40" y="120" fill="#6ea8ff" font-family="Consolas,monospace" font-size="12">ACTIONS / UPDATE PROFILE CARDS</text>
+</svg>
