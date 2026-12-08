@@ -1,50 +1,50 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="480" viewBox="0 0 1500 480" role="img" aria-labelledby="title desc">
   <title id="title">epiclucifer07 — software projects</title>
-  <desc id="desc">A dark charcoal developer banner with electric blue and violet light, subtle grid lines, and the words Web, Android, and Interface craft.</desc>
+  <desc id="desc">A warm cream developer banner with espresso-brown orbital lines and the words Web, Android, and Interface craft.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#080b13"/>
-      <stop offset="0.58" stop-color="#101525"/>
-      <stop offset="1" stop-color="#0a0d16"/>
+      <stop offset="0" stop-color="#FCF7EF"/>
+      <stop offset="0.58" stop-color="#F4E8D6"/>
+      <stop offset="1" stop-color="#EAD8C0"/>
     </linearGradient>
-    <radialGradient id="blueGlow">
-      <stop offset="0" stop-color="#2f7cff" stop-opacity=".28"/>
-      <stop offset="1" stop-color="#2f7cff" stop-opacity="0"/>
+    <radialGradient id="caramelGlow">
+      <stop offset="0" stop-color="#C69A6B" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#C69A6B" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="violetGlow">
-      <stop offset="0" stop-color="#8b5cf6" stop-opacity=".20"/>
-      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    <radialGradient id="cocoaGlow">
+      <stop offset="0" stop-color="#795238" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#795238" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#8fc6ff" stop-opacity=".72"/>
-      <stop offset="1" stop-color="#9d7bff" stop-opacity=".38"/>
+      <stop offset="0" stop-color="#B78656" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#705039" stop-opacity=".4"/>
     </linearGradient>
     <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M48 0H0V48" fill="none" stroke="#9aa9d1" stroke-opacity=".065" stroke-width="1"/>
+      <path d="M48 0H0V48" fill="none" stroke="#74573F" stroke-opacity=".045" stroke-width="1"/>
     </pattern>
   </defs>
   <rect width="1500" height="480" fill="url(#bg)"/>
   <rect width="1500" height="480" fill="url(#grid)"/>
-  <ellipse cx="1220" cy="96" rx="450" ry="330" fill="url(#blueGlow)"/>
-  <ellipse cx="1050" cy="445" rx="400" ry="210" fill="url(#violetGlow)"/>
+  <ellipse cx="1220" cy="96" rx="450" ry="330" fill="url(#caramelGlow)"/>
+  <ellipse cx="1050" cy="445" rx="400" ry="210" fill="url(#cocoaGlow)"/>
   <path d="M888 0c196 79 264 232 612 248M935 0c174 99 244 220 565 292M1010 0c136 89 222 200 490 327" fill="none" stroke="url(#stroke)" stroke-width="1.2" opacity=".62"/>
-  <path d="M992 480c59-126 142-247 314-344M1120 480c47-103 111-203 258-277" fill="none" stroke="#82aaff" stroke-opacity=".24" stroke-width="1"/>
+  <path d="M992 480c59-126 142-247 314-344M1120 480c47-103 111-203 258-277" fill="none" stroke="#8B674A" stroke-opacity=".24" stroke-width="1"/>
   <circle cx="1165" cy="235" r="142" fill="none" stroke="url(#stroke)" stroke-opacity=".45"/>
-  <circle cx="1165" cy="235" r="104" fill="none" stroke="#9dbbff" stroke-opacity=".18"/>
-  <circle cx="1165" cy="235" r="4" fill="#a8caff"/>
-  <circle cx="1307" cy="235" r="4" fill="#a78bfa"/>
-  <circle cx="1089" cy="139" r="3" fill="#79baff" opacity=".8"/>
-  <g fill="#cbd5e1" opacity=".62">
+  <circle cx="1165" cy="235" r="104" fill="none" stroke="#906D4F" stroke-opacity=".2"/>
+  <circle cx="1165" cy="235" r="4" fill="#7B5437"/>
+  <circle cx="1307" cy="235" r="4" fill="#B78656"/>
+  <circle cx="1089" cy="139" r="3" fill="#A87B50" opacity=".8"/>
+  <g fill="#72563F" opacity=".58">
     <circle cx="1000" cy="111" r="1.6"/><circle cx="1368" cy="103" r="1.4"/><circle cx="1432" cy="370" r="1.7"/>
     <circle cx="948" cy="362" r="1.2"/><circle cx="1261" cy="62" r="1.3"/><circle cx="1115" cy="396" r="1.4"/>
     <circle cx="1390" cy="190" r="1.2"/><circle cx="1044" cy="228" r="1.1"/><circle cx="1294" cy="424" r="1.2"/>
   </g>
-  <path d="M88 76h42M88 76v42M1412 404h-42M1412 404v-42" fill="none" stroke="#8bbcff" stroke-width="2" stroke-opacity=".7"/>
-  <text x="112" y="132" fill="#8dbbff" font-family="Consolas, 'Courier New', monospace" font-size="15" letter-spacing="4">DEVELOPER PROFILE / 01</text>
-  <text x="108" y="232" fill="#f4f7ff" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" letter-spacing="-1">epiclucifer07</text>
-  <rect x="112" y="258" width="54" height="3" rx="1.5" fill="#76b5ff"/>
-  <rect x="171" y="258" width="25" height="3" rx="1.5" fill="#9d7bff"/>
-  <text x="112" y="314" fill="#b8c4dd" font-family="Arial, Helvetica, sans-serif" font-size="23" letter-spacing=".5">Web · Android · Interface craft</text>
-  <text x="112" y="367" fill="#74819d" font-family="Consolas, 'Courier New', monospace" font-size="14" letter-spacing="2">REACT / TYPESCRIPT / KOTLIN / JETPACK COMPOSE</text>
-  <text x="1386" y="444" fill="#74819d" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="2" text-anchor="end">BUILD WITH INTENT</text>
+  <path d="M88 76h42M88 76v42M1412 404h-42M1412 404v-42" fill="none" stroke="#8A6242" stroke-width="2" stroke-opacity=".7"/>
+  <text x="112" y="132" fill="#79583D" font-family="Consolas, 'Courier New', monospace" font-size="15" letter-spacing="4">DEVELOPER PROFILE / 01</text>
+  <text x="108" y="232" fill="#3E2C20" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" letter-spacing="-1">epiclucifer07</text>
+  <rect x="112" y="258" width="54" height="3" rx="1.5" fill="#986B45"/>
+  <rect x="171" y="258" width="25" height="3" rx="1.5" fill="#C49B70"/>
+  <text x="112" y="314" fill="#614934" font-family="Arial, Helvetica, sans-serif" font-size="23" letter-spacing=".5">Web · Android · Interface craft</text>
+  <text x="112" y="367" fill="#806A55" font-family="Consolas, 'Courier New', monospace" font-size="14" letter-spacing="2">REACT / TYPESCRIPT / KOTLIN / JETPACK COMPOSE</text>
+  <text x="1386" y="444" fill="#806A55" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="2" text-anchor="end">BUILD WITH INTENT</text>
 </svg>
