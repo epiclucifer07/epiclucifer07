@@ -28,5 +28,20 @@ jobs:
           cards: overview,contributions,momentum,languages
           output-dir: assets/profile-cards
           themes: dark
-          palette: blue
-          commit: true
+          palette: blue # The post-processing step applies the cream and brown palette.
+          commit: false
+
+      - name: Apply the cream and brown palette
+        run: python scripts/theme_profile_cards.py
+
+      - name: Commit themed profile cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/profile-cards/*.dark.svg
+          if git diff --cached --quiet; then
+            echo "No profile card changes."
+          else
+            git commit -m "chore(profile): refresh cream and brown cards [skip ci]"
+            git push
+          fi
