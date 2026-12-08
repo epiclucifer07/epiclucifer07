@@ -1,0 +1,32 @@
+name: Update profile cards
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - .github/workflows/profile-cards.yml
+  schedule:
+    - cron: "17 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v7
+
+      - name: Generate local SVG cards
+        uses: seijikohara/profile-cards-action@v1.17.15
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          username: epiclucifer07
+          cards: overview,contributions,momentum,languages
+          output-dir: assets/profile-cards
+          themes: dark
+          palette: blue
+          commit: true
